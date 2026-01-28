@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimono Studio - Photography Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/header-logo.png" alt="Kimono Logo">
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </nav>
+                <div class="header-icons">
+                    <button class="icon-btn hamburger-btn" id="menuToggle">
+                        <img src="assets/hamburger.png" alt="Menu">
+                    </button>
+                    <button class="icon-btn search-btn">
+                        <img src="assets/search.png" alt="Search">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-slides">
+                <div class="hero-slide active" style="background-image: url('assets/banner-bg-img.png');"></div>
+                <div class="hero-slide" style="background-image: url('assets/slide2.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('assets/slide3.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('assets/slide4.jpg');"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-tagline">PHOTOGRAPHY AGENCY</p>
+                <h1 class="hero-heading">Make Portfolio With<br>Kimono Studio</h1>
+                <p class="hero-description">The talent at kimono runs wide and deep. Across many markets & typologies,
+                    our team members</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">
+                        Book Kimono
+                        <img src="assets/arrow-trend-up.png" alt="Arrow" class="btn-icon">
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        Book Kimono
+                        <img src="assets/arrow-trend-up.png" alt="Arrow" class="btn-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Navigation -->
+        <div class="slider-nav">
+            <div class="container">
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevBtn">Prev</button>
+                    <span class="slider-line"></span>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                        <span class="dot" data-slide="3"></span>
+                    </div>
+                    <span class="slider-line"></span>
+                    <button class="slider-btn" id="nextBtn">Next</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-background">
+            <div class="services-lines"></div>
+        </div>
+        <div class="container">
+            <div class="services-content">
+                <div class="services-header">
+                    <p class="services-label">01 // <span>Services</span></p>
+                    <h2 class="services-title">Our Photography</h2>
+                    <h3 class="services-subtitle">Services</h3>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon service-icon-camera">
+                            <img src="assets/photo-camera.png" alt="Camera Icon">
+
+                        </div>
+                        <p class="service-number">01</p>
+                        <h4 class="service-name">Wedding Photography</h4>
+                    </div>
+                    <div class="service-icon service-icon-camera">
+                        <img src="assets/drone.png" alt="Camera Icon">
+
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon service-icon-drone">
+                            <img src="assets/drone.png" alt="Drone Icon">
+                        </div>
+                        <p class="service-number">02</p>
+                        <h4 class="service-name">Drone Cinematography</h4>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon service-icon-film">
+                            <img src="assets/heart.png" alt="Film Icon">
+
+                        </div>
+                        <p class="service-number">03</p>
+                        <h4 class="service-name">Wedding Photography</h4>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon service-icon-camera">
+                            <img src="assets/photo-camera.png" alt="Camera Icon">
+
+                        </div>
+                        <p class="service-number">04</p>
+                        <h4 class="service-name">Personal Portfolio Shoot</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Albums Section -->
+    <section class="photo-albums" id="photo-albums">
+        <div class="photo-albums-vertical-label">Photo Albums</div>
+        <div class="container">
+            <div class="photo-albums-content">
+                <div class="photo-albums-header">
+                    <p class="photo-albums-label">01// <span>Photo Albums</span></p>
+                    <h2 class="photo-albums-heading">Collection of photos All of Your Best Works</h2>
+                </div>
+                <div class="photo-albums-slider-wrapper">
+                    <div class="photo-albums-slider">
+                        <div class="photo-albums-slide">
+                            <img src="assets/c(1).png" alt="Photo Album 1">
+                        </div>
+                        <div class="photo-albums-slide">
+                            <img src="assets/c(2).png" alt="Photo Album 2">
+                        </div>
+                        <div class="photo-albums-slide">
+                            <img src="assets/c(3).png" alt="Photo Album 3">
+                        </div>
+                        <div class="photo-albums-slide">
+                            <img src="assets/c(3).png" alt="Photo Album 3">
+                        </div>
+                        <div class="photo-albums-slide">
+                            <img src="assets/c(3).png" alt="Photo Album 3">
+                        </div>
+                        <div class="photo-albums-slide">
+                            <img src="assets/c(3).png" alt="Photo Album 3">
+                        </div>
+                    </div>
+                    <button class="photo-albums-nav photo-albums-prev" id="photoAlbumsPrev">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18L9 12L15 6" stroke="white" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <button class="photo-albums-nav photo-albums-next" id="photoAlbumsNext">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18L15 12L9 6" stroke="white" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="photo-albums-watermark">Portfolio</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose" id="why-choose">
+        <div class="why-choose-bg" style="background-image: url('assets/choose-bg.png');"></div>
+        <div class="container">
+            <div class="why-choose-content">
+                <div class="why-choose-left">
+                    <p class="why-choose-label">01// <span>Our Features</span></p>
+                    <h2 class="why-choose-heading">Why choose Us</h2>
+                    <ul class="why-choose-list">
+                        <li class="why-choose-item active" data-why-image="assets/medium-shot-groom-eating-cake.png"
+                            data-why-logo="assets/header-logo.png"
+                            data-why-desc="Kimono have 20+ years of experence of photography &amp; videography, which makes us the pioneers in this profession. We are having so muh fun doing this."
+                            data-stat-one="50+" data-stat-one-label="Photographers" data-stat-two="300"
+                            data-stat-two-label="Events Covered">
+                            <span class="why-choose-icon">→</span>
+                            <span>20+ Years Experience</span>
+                        </li>
+                        <li class="why-choose-item" data-why-image="assets/medium-shot-groom-eating-cake.png"
+                            data-why-logo="assets/header-logo.png"
+                            data-why-desc="Our experienced team captures every candid and emotional moment so you can relive your wedding day forever."
+                            data-stat-one="25+" data-stat-one-label="Wedding Projects / Year" data-stat-two="4.9"
+                            data-stat-two-label="Average Rating">
+                            <span class="why-choose-icon">→</span>
+                            <span>Creative Storytelling</span>
+                        </li>
+                        <li class="why-choose-item" data-why-image="assets/medium-shot-groom-eating-cake.png"
+                            data-why-logo="assets/header-logo.png"
+                            data-why-desc="We travel with you, offering complete destination wedding coverage with a compact and efficient crew."
+                            data-stat-one="15+" data-stat-one-label="Cities Covered" data-stat-two="24/7"
+                            data-stat-two-label="Support">
+                            <span class="why-choose-icon">→</span>
+                            <span>Destination Ready Team</span>
+                        </li>
+                        <li class="why-choose-item" data-why-image="assets/medium-shot-groom-eating-cake.png"
+                            data-why-logo="assets/header-logo.png"
+                            data-why-desc="From pre-wedding shoots to reception highlights, we deliver complete photography &amp; videography packages."
+                            data-stat-one="100%" data-stat-one-label="Coverage" data-stat-two="7 Days"
+                            data-stat-two-label="Delivery Time*">
+                            <span class="why-choose-icon">→</span>
+                            <span>End-to-End Coverage</span>
+                        </li>
+                        <li class="why-choose-item" data-why-image="assets/medium-shot-groom-eating-cake.png"
+                            data-why-logo="assets/header-logo.png"
+                            data-why-desc="We use cinema-grade cameras, lenses and lighting so every frame looks like it belongs on the big screen."
+                            data-stat-one="8K" data-stat-one-label="Video Ready" data-stat-two="Pro"
+                            data-stat-two-label="Gear Line-up">
+                            <span class="why-choose-icon">→</span>
+                            <span>Premium Equipment</span>
+                        </li>
+                        <li class="why-choose-item" data-why-image="assets/medium-shot-groom-eating-cake.png"
+                            data-why-logo="assets/header-logo.png"
+                            data-why-desc="Dedicated project managers, clear communication and flexible packages make working with us effortless."
+                            data-stat-one="300+" data-stat-one-label="Happy Couples" data-stat-two="98%"
+                            data-stat-two-label="Referral Rate">
+                            <span class="why-choose-icon">→</span>
+                            <span>Client-First Approach</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="why-choose-right">
+                    <div class="why-choose-image-wrap">
+                        <img src="assets/medium-shot-groom-eating-cake.png"
+                            alt="Wedding photography - groom eating cake" class="why-choose-image">
+                        <div class="why-choose-card">
+                            <img src="assets/header-logo.png" alt="Kimono Logo" class="why-choose-card-logo">
+                            <p class="why-choose-card-desc">Kimono have 20+ years of experence of
+                                photography & videography,
+                                which makes us the
+                                pioneers in this profession. We are having so
+                                muh fun doing this.</p>
+                            <a href="#" class="btn btn-primary why-choose-card-btn">
+                                Book Kimono
+                                <img src="assets/arrow-trend-up.png" alt="Arrow" class="btn-icon">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="why-choose-stats">
+                        <div class="why-choose-stat why-choose-stat-light">
+                            <span class="why-choose-stat-num">50+</span>
+                            <span class="why-choose-stat-label">Photographers</span>
+                        </div>
+                        <div class="why-choose-stat why-choose-stat-red">
+                            <span class="why-choose-stat-num">300</span>
+                            <span class="why-choose-stat-label">Events Covered</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-bg" style="background-image: url('assets/footer-background.png');"></div>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-column footer-left">
+                    <ul class="footer-nav">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Packages</a></li>
+                        <li><a href="#">Gallery Us</a></li>
+                        <li><a href="#">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-center">
+                    <div class="footer-logo">
+                        <img src="assets/footer-logo.png" alt="Kimono Logo" class="footer-logo-img">
+                    </div>
+                    <p class="footer-cta-text">Sign up for all the latest<br>news and offers</p>
+                    <a href="#" class="footer-btn">Book Kimono</a>
+                </div>
+                
+                <div class="footer-column footer-right">
+                    <ul class="footer-nav">
+                        <li><a href="#">Booking</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Recent Posts</a></li>
+                        <li><a href="#">Latest News</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
